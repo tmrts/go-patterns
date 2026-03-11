@@ -101,6 +101,7 @@ A curated collection of idiomatic design & application patterns for Go language.
 
 | Pattern | Description | Status |
 |:-------:|:----------- |:------:|
+| [Empty Struct](/idiom/empty-struct.md) | Uses a struct with no fields to clarify intent and reduce memory usage | ✔ |
 | [Functional Options](/idiom/functional-options.md) | Allows creating clean APIs with sane defaults and idiomatic overrides | ✔ |
 
 ## Anti-Patterns
